@@ -1,0 +1,56 @@
+img{
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  padding: 10px 10px 10px 50px;
+  float: inline-start;
+}
+#b{
+    float: left;
+    text-align: center;
+    margin: 10px;
+}
+#c{
+    text-align: center;
+}
+#e{
+    padding-top: 0px;
+    float: right;
+    width: 30px;
+    height: 30px;
+}
+#f{
+    float: inline-end;
+    width: 30px;
+    height: 30px;
+}
+ul{
+    display: flex;
+    margin: 5px;
+    padding: 20px;
+}
+li{
+    font-size: 30px;
+    padding: 20px;
+    margin: 10px;
+}
+#g{
+    padding: 20px;
+}
+input{
+    background: 50px;
+    padding: 13px;
+    width: 1100px;
+    text-align: start;
+}
+h1{
+    text-align: center;
+    font-size: 70px;
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+h3{
+    font-size: 35px;
+}
